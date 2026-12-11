@@ -83,6 +83,24 @@ docker compose build
 docker compose up
 ```
 
-TODO: add in the testing and either a link to a guide for the prom and graf interfaces or write one myself...
+TODO: add in the testing and either a link to a guide for the prometheus and grafana interfaces or write one myself...
 
-TODO: instructions for setting up the node_exporter to run automatically.
+Once this is all working go ahead and properly install the node exporter application and set to start automatically, on the vm or lxc you were running it on to test.... 
+
+```bash
+# CTRL-C to exit....
+# download the install script and the service file from github...
+wget https://github.com/digitao/HomelabInABox/raw/refs/heads/main/node_mon.tgz
+tar -xzpf node_mon.tgz
+# exec install script...
+node_mon/INSTALL.sh
+# check the service is running....
+sudo systemctl status node_exporter
+# cleanup
+cd ../
+rm -r node_exporter*
+```
+
+Then of course do this on any hosts you want to monitor then go ahead and add those hosts to the -target line of prometheus
+
+
