@@ -70,6 +70,8 @@ You should see `active (running)` in the status output. If you don't, jump ahead
 
 ### 7. Finish setup in the web interface
 
-go to http://hl-gitea.lan:3000/ and finish up the setup there, if you are familiar with github it's almost identical AFAICS.
+go to http://hl-gitea.lan:3000/ and finish up the setup there, its all pretty self explanatory.
+
+From there if you are familiar with github it's almost identical AFAICS.
 
 
