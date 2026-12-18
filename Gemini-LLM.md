@@ -6,7 +6,7 @@ Selecting the model runner (e.g. llama.cpp, vllm, strata etc) is probably easier
 
 ## Why Have A Gemini Setup
 
-Running the server as a gemini (two faces) is because like most of us I can't afford multiple GPU's (or at least if I have multiple GPU's I want to use all of them to run the LLM) and I don't want to use the best of these for just running llm's I want to game in my downtime too, so this setup is my attempt at a machine that does both, when I'm working (or my agents are working for me) the machine is left at its login prompt (loading gnome or KDE takes around a 900MB of that oh so precious VRAM), and accessed remotely, then when it game time seitch the KVM to gemini and launch steam, all the agents should get shut off, the LLM server should get shut down, than steam launchs... game time.
+Running the server as a gemini (two faces) is because like most of us I can't afford multiple GPU's (or at least if I have multiple GPU's I want to use all of them to run the LLM) and I don't want to use the best of these for just running llm's I want to game in my downtime too, so this setup is my attempt at a machine that does both, when I'm working (or my agents are working for me) the machine is left at its login prompt (loading gnome or KDE takes around a 900MB of that oh so precious VRAM), and accessed remotely, then when it game time switch the KVM to gemini and launch steam, all the agents should get shut off, the LLM server should get shut down, than steam launchs... game time.
 
 The one problem I have yet to solve is a way of checking the agents aren't currently doing something that shouldn't be interrupted, room for improvement then!
 
