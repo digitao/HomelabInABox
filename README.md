@@ -14,6 +14,21 @@ I'm writing this as I redo a lot of stuff on my own box, but if you are starting
 
 TODO: discuss when to use containers vs VM's
 
- 
+### LXC Setups
+
+If you are creating LXC containers one option really helps make administration easy, if you use a password manager let it suggest a secure password for you, one thing that really helps is to create an ssh key on the machine you would use to administer everything (see below), then when you create Containers on the first page add that key (from \~/.ssh/id_ed25519.pub) to your container, then after creation is complete 'ssh root@\<new_hostname\>' will take you straight to a root shell inside the container
+
+```bash
+ssh-keygen -t ed25519
+```
+
+one thing that is particular to debian, is that the locales never seem to get set within the container, which can cause lots of subtle problems, so go ahead and set it, then make sure you update.
+
+```bash
+# configure the Locale to yours
+dpkg-reconfigure locales
+# then update the system
+apt update && apt upgrade -y
+```
 
 
